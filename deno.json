@@ -1,0 +1,9 @@
+{
+  "name": "@studiowebux/debugcli",
+  "version": "1.0.0",
+  "exports": "./src/mod.ts",
+  "publish": {
+    "include": ["LICENSE", "README.md", "src/**/*.ts"],
+    "exclude": [".github/", "examples/"]
+  }
+}
